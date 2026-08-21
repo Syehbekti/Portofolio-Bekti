@@ -1,0 +1,23 @@
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 20px;
+}
+.section-title__dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--primary);
+  box-shadow: 0 0 10px var(--primary);
+}
+.section-title h2 {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+.section-title__eyebrow {
+  color: var(--muted);
+  font-size: 10px;
+  margin-left: 5px;
+}

@@ -1,0 +1,7 @@
+.education-card { display: grid; grid-template-columns: 55px 100px 1fr; align-items: center; gap: 15px; padding: 15px; border: 1px solid var(--border); border-radius: 9px; background: var(--surface); }
+.education-icon { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; color: white; background: var(--primary); }
+.education-year { font-size: 8px; color: var(--muted); }
+.education-card h3 { font-size: 12px; margin-bottom: 3px; }
+.education-card b { color: var(--primary); font-size: 9px; }
+.education-card p { max-width: 600px; color: var(--muted); font-size: 8px; line-height: 1.55; margin-top: 5px; }
+@media (max-width: 600px) { .education-card { grid-template-columns: 45px 1fr; } .education-card > div:last-child { grid-column: 1 / -1; } }

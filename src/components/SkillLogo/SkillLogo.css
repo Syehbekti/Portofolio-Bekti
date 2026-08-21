@@ -1,0 +1,31 @@
+.skill-logo {
+  flex: 0 0 240px;
+  min-height: 150px;
+  padding: 22px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.skill-logo img {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+}
+.skill-logo h3 { font-size: 13px; margin-bottom: 5px; }
+.skill-logo p { font-size: 9px; line-height: 1.5; color: var(--muted); }
+.skill-logo--html { border-bottom: 2px solid #f16529; }
+.skill-logo--css { border-bottom: 2px solid #2965f1; }
+.skill-logo--javascript { border-bottom: 2px solid #f0db4f; }
+.skill-logo--laravel { border-bottom: 2px solid #ff2d3d; }
+.skill-logo--php { border-bottom: 2px solid #777bb4; }
+.skill-logo--python { border-bottom: 2px solid #3776ab; }
+.skill-logo--github { border-bottom: 2px solid #999; }
+
+@media (max-width: 650px) {
+  .skill-logo { flex-basis: 190px; min-height: 130px; }
+}

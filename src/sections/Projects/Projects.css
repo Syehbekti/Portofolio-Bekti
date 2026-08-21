@@ -1,0 +1,14 @@
+.projects-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.project-card { overflow: hidden; border: 1px solid var(--border); border-radius: 9px; background: var(--surface); box-shadow: var(--shadow); }
+.project-image { aspect-ratio: 16/9; overflow: hidden; background: var(--surface-2); }
+.project-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+.project-card:hover img { transform: scale(1.05); }
+.project-content { padding: 12px; }
+.project-content h3 { font-size: 11px; margin-bottom: 5px; }
+.project-content p { min-height: 50px; color: var(--muted); font-size: 8.5px; line-height: 1.55; }
+.tags { display: flex; flex-wrap: wrap; gap: 4px; margin: 8px 0 10px; }
+.tags span { padding: 3px 5px; border: 1px solid var(--border); border-radius: 4px; color: var(--muted); font-size: 7px; }
+.project-actions { display: flex; gap: 5px; }
+.btn--small { min-height: 29px; padding: 0 9px; font-size: 8px; }
+@media (max-width: 900px) { .projects-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 500px) { .projects-grid { grid-template-columns: 1fr; } }
