@@ -35,16 +35,6 @@ function Projects() {
 
               <div className="project-actions">
                 <a
-                  className="btn btn--small"
-                  href={project.lihat}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Lihat
-                  <ExternalLink size={12} />
-                </a>
-
-                <a
                   className="btn btn--small btn--outline"
                   href={project.github}
                   target="_blank"
