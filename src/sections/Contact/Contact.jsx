@@ -8,7 +8,7 @@ function Contact() {
   const handleSubmit = (event) => {
     event.preventDefault();
     alert(
-      "Pesan siap dikirim. Hubungkan form ini ke backend/email service untuk pengiriman nyata."
+      "Pesan siap dikirim."
     );
   };
 
@@ -26,14 +26,13 @@ function Contact() {
           viewport={{ once: true }}
         >
           <p className="contact-kicker">
-            LET&apos;S BUILD
+            Bersama&apos;Sama
             <br />
-            SOMETHING TOGETHER
+            Membangun Projek
           </p>
 
           <p className="contact-text">
-            Jika kamu tertarik untuk bekerja sama atau ingin berdiskusi tentang
-            project, jangan ragu untuk menghubungi saya!
+            Jika kamu tertarik untuk bekerja sama.Hubungi saya Bekti!
           </p>
 
           <a href={`mailto:${site.email}`}>
@@ -76,7 +75,7 @@ function Contact() {
           <strong>
             Jangan Mudah Menyerah
             <br />
-            &amp; Teruslah berkarya
+            &amp; Kayak Saya UHUYY
           </strong>
 
           <div className="freelance-bars">///// ///// /////</div>

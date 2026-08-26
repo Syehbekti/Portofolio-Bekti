@@ -53,20 +53,20 @@ export const certificates = [
     issuer: "Dicoding Indonesia",
     year: "2024",
     image: "/images/certificates/Sertifikat8.png",
-    link: "/images/certificates/certificate-08.png"
+    link: "/images/certificates/Sertifikat8.png"
   },
   {
     title: "Dasar UI/UX Design",
     issuer: "Dicoding Indonesia",
     year: "2024",
     image: "/images/certificates/Sertifikat9.png",
-    link: "/images/certificates/certificate-09.png"
+    link: "/images/certificates/Sertifikat9.png"
   },
   {
     title: "Problem Solving Basic",
     issuer: "HackerRank",
     year: "2024",
     image: "/images/certificates/Sertifikat10.png",
-    link: "/images/certificates/certificate-10.png"
+    link: "/images/certificates/Sertifikat10.png"
   }
 ];

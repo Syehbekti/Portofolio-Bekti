@@ -5,7 +5,6 @@ export const projects = [
       "Game Tembak bebek 2d Sederhana",
     image: "/images/projects/project-01.png",
     tags: ["Godot Engine"],
-    lihat: "#",
     github: "#"
   },
   {
@@ -14,7 +13,6 @@ export const projects = [
       "Website portfolio",
     image: "/images/projects/project-02.png",
     tags: ["React JS", "Vite", "CSS"],
-    lihat: "#",
     github: "#"
   },
   {
@@ -23,7 +21,6 @@ export const projects = [
       "Website kasir sederhana",
     image: "/images/projects/project-03.png",
     tags: ["Laravel", "JavaScript", "HTML", "CSS"],
-    lihat: "#",
     github: "#"
   },
   {
@@ -32,7 +29,6 @@ export const projects = [
       "Website penjualan produk.",
     image: "/images/projects/project-04.png",
     tags: ["Laravel", "HTML", "CSS"],
-    lihat: "#",
     github: "#"
   }
 ];

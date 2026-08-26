@@ -34,12 +34,12 @@ const items = [
   {
     icon: MapPin,
     label: "Lokasi",
-    value: "Indonesia"
+    value: "Depok, Jawa Barat, Indonesia"
   },
   {
     icon: Flag,
     label: "Motto",
-    value: "Pantang Menyerah"
+    value: "Jangan mudah nyerah dong"
   }
 ];
 

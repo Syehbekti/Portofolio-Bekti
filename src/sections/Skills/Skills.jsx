@@ -29,10 +29,6 @@ function Skills() {
           ))}
         </motion.div>
       </div>
-
-      <p className="skills-note">
-        7 logo berjalan terus dari kanan ke kiri dan muncul kembali dari kanan.
-      </p>
     </section>
   );
 }

@@ -18,7 +18,7 @@ function Education() {
           <GraduationCap size={25} />
         </div>
 
-        <div className="education-year">2021 — Sekarang</div>
+        <div className="education-year">2025 — Sekarang</div>
 
         <div>
           <h3>SMK PLUS PELITA NUSANTARA</h3>
